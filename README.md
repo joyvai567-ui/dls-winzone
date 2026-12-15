@@ -1,4 +1,4 @@
-# JOY VAN Flutter starter
+# JOY VAI Flutter starter
 
 এটি JOY VAN DLS Tournament অ্যাপের প্রথম Flutter UI starter।
 
